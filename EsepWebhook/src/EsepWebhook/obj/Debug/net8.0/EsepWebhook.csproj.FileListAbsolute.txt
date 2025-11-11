@@ -1,0 +1,17 @@
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\EsepWebhook.deps.json
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\EsepWebhook.runtimeconfig.json
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\EsepWebhook.dll
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\EsepWebhook.pdb
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\Amazon.Lambda.Core.dll
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\bin\Debug\net8.0\Amazon.Lambda.Serialization.SystemTextJson.dll
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.csproj.AssemblyReference.cache
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.AssemblyInfoInputs.cache
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.AssemblyInfo.cs
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.csproj.CoreCompileInputs.cache
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebh.2DAAD0C6.Up2Date
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.dll
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\refint\EsepWebhook.dll
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.pdb
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\EsepWebhook.genruntimeconfig.cache
+c:\Users\avpas\Documents\Misc School Files\EsepWebhook\src\EsepWebhook\obj\Debug\net8.0\ref\EsepWebhook.dll
